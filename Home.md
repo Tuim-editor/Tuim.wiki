@@ -1,4 +1,4 @@
-# Tuim Wiki
+# Tuim - Text Editor Wiki
 
 Welcome to the official **Tuim Wiki**! Tuim is a modern terminal workspace written in Zig with an embedded, isolated Neovim editing engine. It combines an Explorer, Git sidebar, persistent integrated shell, native settings panel, and coding assistant launchers into one keyboard- and mouse-accessible interface.
 
